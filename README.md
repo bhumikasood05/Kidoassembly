@@ -64,7 +64,17 @@ Kidoassembly/
 
 ## 🧭 Current Scope
 
-This repository currently contains a single-page browser prototype. Progress and profile data should be treated as demo/local application state unless persistence is added and verified. Before using with real children, add appropriate privacy protections, accessibility checks, age-appropriate content review, and secure data handling.
+This repository currently contains a single-page browser prototype (`index.html`, ~981 lines). Progress and profile data are demo/local application state. Tailwind CSS and Google Fonts (`Nunito`) are loaded from CDNs, so styling requires an internet connection. Before using with real children, add appropriate privacy protections, accessibility checks, age-appropriate content review, and secure data handling.
+
+## Future Improvements
+
+- Split `index.html` into modular `css/` and `js/` files for easier maintenance.
+- Add verified screenshots of the adventure map and mini-games.
+- Add offline styling fallback and keyboard accessibility review.
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
 
 ---
 
